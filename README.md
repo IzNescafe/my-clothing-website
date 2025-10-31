@@ -1,8 +1,3 @@
-Absolutely! Here’s a **professional README.md** you can use for your project, with clear **step-by-step setup instructions** for anyone to clone and run your Next.js + Tailwind v4 + ShadCN UI clothing website project:
-
----
-
-````markdown
 # My Clothing Website
 
 A customizable T-shirt and sticker online store built with **Next.js**, **TypeScript**, **Tailwind CSS v4**, and **ShadCN UI**.  
